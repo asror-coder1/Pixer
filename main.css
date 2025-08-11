@@ -1,58 +1,106 @@
 :root {
-    --button-color: #09f3d3;
-    --light-color: #d4f1832b;
-    --text-color: #f71221;
-    --bg-color: #fff;
+  --button-color: #09f3d3;
+  --light-color: #d4f1832b;
+  --text-color: #f71221;
+  --bg-color: #fff;
+}
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+ul {
+  list-style: none;
+}
+
+a {
+  text-decoration: none;
+}
+
+button {
+  cursor: pointer;
+}
+/* header - start */
+.header {
+  padding: 18px 0;
+}
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+.header__wrapper {
+  display: flex;
+  align-items: center;
+}
+
+.header__menu {
+  display: flex;
+  gap: 32px;
+  margin-left: auto;
+}
+
+.header__link {
+  color: var(--text-color);
+}
+.header__btn {
+  background-color: var(--button-color);
+  color: var(--bg-color);
+  width: 159px;
+  height: 40px;
+  border-radius: 5px;
+  padding: 8px 16px;
+  margin-left: 20px;
+  border: none;
+}
+
+/* header - end */
+
+.header {
+  padding: 18px 0;
+  border-bottom: 2px solid black;
+}
+.container {
+}
+.header__wrapper {
+}
+.header__logo {
+}
+.header__menu {
+  margin-left: auto;
+}
+.header__menu-item {
+}
+.header__link {
+  font-size: 16px;
+  text-decoration: none;
+  color: black;
+}
+.header__btn {
+  padding: 15px 15px;
+  background-color: blue;
+  color: white;
+  border: 0;
+  border-radius: 8px;
+  margin-left: 20px;
+}
+.bi {
+}
+.bi-list {
+  font-size: 35px;
+  cursor: pointer;
+  display: none;
+}
+
+@media only screen and (max-width: 480px) {
+  .header__logo {
+    margin: right auto;
   }
-  * {
-    padding: 0;
-    margin: 0;
-    box-sizing: border-box;
-  }
-  
-  ul {
-    list-style: none;
-  }
-  
-  a {
-    text-decoration: none;
-  }
-  
-  button {
-    cursor: pointer;
-  }
-  /* header - start */
-  .header {
-    padding: 18px 0;
-  }
-  .container {
-    max-width: 1100px;
-    margin: 0 auto;
-    padding: 0 20px;
-  }
-  .header__wrapper {
-    display: flex;
-    align-items: center;
-  }
-  
   .header__menu {
-    display: flex;
-    gap: 32px;
-    margin-left: auto;
+    display: none;
   }
-  
-  .header__link {
-    color: var(--text-color);
+  .bi-list {
+    display: block;
   }
-  .header__btn {
-    background-color: var(--button-color);
-    color: var(--bg-color);
-    width: 159px;
-    height: 40px;
-    border-radius: 5px;
-    padding: 8px 16px;
-    margin-left: 20px;
-    border: none;
-  }
-  
-  /* header - end */
+}
